@@ -1,0 +1,510 @@
+{
+  "version": 3,
+  "physics": {
+    "gravityPxPerSec2": 1900,
+    "flapVelocityPxPerSec": -430,
+    "maxFallSpeedPxPerSec": 680,
+    "fixedStepSec": 0.0167
+  },
+  "pipe": {
+    "gapPx": 180,
+    "widthPx": 52,
+    "spawnSpacingPx": 200,
+    "maxCenterDropPx": 100,
+    "centerRangePx": [
+      150,
+      450
+    ]
+  },
+  "difficulty": [
+    {
+      "scoreFrom": 0,
+      "speedPxPerSec": 250,
+      "spacingPx": 200,
+      "gapPx": 180
+    },
+    {
+      "scoreFrom": 10,
+      "speedPxPerSec": 275,
+      "spacingPx": 195,
+      "gapPx": 180
+    },
+    {
+      "scoreFrom": 20,
+      "speedPxPerSec": 300,
+      "spacingPx": 190,
+      "gapPx": 180
+    },
+    {
+      "scoreFrom": 30,
+      "speedPxPerSec": 325,
+      "spacingPx": 185,
+      "gapPx": 180
+    },
+    {
+      "scoreFrom": 40,
+      "speedPxPerSec": 350,
+      "spacingPx": 180,
+      "gapPx": 180
+    }
+  ],
+  "growMode": {
+    "enabled": false,
+    "baseHeightPx": 36,
+    "sizeStepPx": 6,
+    "scorePerStep": 8,
+    "maxHeightPx": 72,
+    "gapCompensate": true
+  },
+  "modes": [
+    {
+      "key": "easy",
+      "name": "简单模式",
+      "shortName": "简单",
+      "tagline": "间隙更大 · 速度更慢 · 适合新手",
+      "speedMul": 0.85,
+      "spacingMul": 1.15,
+      "gapPx": 220,
+      "grow": false,
+      "accent": "#34D399",
+      "swing": false,
+      "swingFromScore": 6,
+      "swingEvery": 3,
+      "swingAmpPx": 34,
+      "swingSpeedRad": 2.2,
+      "medalTiers": [
+        15,
+        30,
+        50,
+        75
+      ]
+    },
+    {
+      "key": "normal",
+      "name": "普通模式",
+      "shortName": "普通",
+      "tagline": "标准间隙与速度 · 经典手感",
+      "speedMul": 1.0,
+      "spacingMul": 1.0,
+      "gapPx": 180,
+      "grow": false,
+      "accent": "#38BDF8",
+      "swing": false,
+      "swingFromScore": 6,
+      "swingEvery": 3,
+      "swingAmpPx": 34,
+      "swingSpeedRad": 2.2,
+      "medalTiers": [
+        10,
+        20,
+        35,
+        50
+      ]
+    },
+    {
+      "key": "hard",
+      "name": "困难模式",
+      "shortName": "困难",
+      "tagline": "间隙更小 · 速度更快 · 摆动管道",
+      "speedMul": 1.2,
+      "spacingMul": 0.86,
+      "gapPx": 150,
+      "grow": false,
+      "accent": "#FB7185",
+      "swing": true,
+      "swingFromScore": 6,
+      "swingEvery": 3,
+      "swingAmpPx": 34,
+      "swingSpeedRad": 2.2,
+      "medalTiers": [
+        6,
+        12,
+        22,
+        35
+      ]
+    },
+    {
+      "key": "grow",
+      "name": "成长模式",
+      "shortName": "成长",
+      "tagline": "小鸟越飞越大 · 间隙同步补偿",
+      "speedMul": 1.0,
+      "spacingMul": 1.0,
+      "gapPx": 180,
+      "grow": true,
+      "accent": "#A78BFA",
+      "swing": false,
+      "swingFromScore": 6,
+      "swingEvery": 3,
+      "swingAmpPx": 34,
+      "swingSpeedRad": 2.2,
+      "medalTiers": [
+        10,
+        20,
+        35,
+        50
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "scoreFrom": 0,
+      "name": "day",
+      "scoreColor": "#FFFFFF",
+      "tint": "#FFFFFF",
+      "tintAlpha": 0.0
+    },
+    {
+      "scoreFrom": 10,
+      "name": "dusk",
+      "scoreColor": "#FFFFFF",
+      "tint": "#FF8A3D",
+      "tintAlpha": 0.1
+    },
+    {
+      "scoreFrom": 20,
+      "name": "night",
+      "scoreColor": "#FFE9A8",
+      "tint": "#0B1B4A",
+      "tintAlpha": 0.26
+    },
+    {
+      "scoreFrom": 30,
+      "name": "dawn",
+      "scoreColor": "#FFFFFF",
+      "tint": "#E8C7FF",
+      "tintAlpha": 0.08
+    }
+  ],
+  "gameplay": {
+    "restartLockMs": 900,
+    "coinPickupRadius": 26,
+    "magnetPickupRadius": 80,
+    "shieldInvulnMs": 1200,
+    "reviveInvulnMs": 1600,
+    "perfectRadiusPx": 26,
+    "perfectBonus": 1
+  },
+  "shopItems": [
+    {
+      "id": "item_shield",
+      "category": "item",
+      "name": "护盾",
+      "description": "每局抵挡一次撞击",
+      "icon": "shield",
+      "price": 150
+    },
+    {
+      "id": "item_magnet",
+      "category": "item",
+      "name": "金币磁铁",
+      "description": "自动吸附附近金币",
+      "icon": "magnet",
+      "price": 120
+    },
+    {
+      "id": "item_double",
+      "category": "item",
+      "name": "双倍金币",
+      "description": "本局金币收益翻倍",
+      "icon": "double",
+      "price": 100
+    },
+    {
+      "id": "item_revive",
+      "category": "item",
+      "name": "复活羽毛",
+      "description": "死亡后原地复活一次",
+      "icon": "feather",
+      "price": 300
+    },
+    {
+      "id": "skin_blue",
+      "category": "bird",
+      "name": "经典蓝",
+      "description": "最初的那只小蓝鸟",
+      "icon": "bird:blue",
+      "price": 0
+    },
+    {
+      "id": "skin_fire",
+      "category": "bird",
+      "name": "烈焰红",
+      "description": "热情似火的小鸟皮肤",
+      "icon": "bird:fire",
+      "price": 150
+    },
+    {
+      "id": "skin_gold",
+      "category": "bird",
+      "name": "黄金鸟",
+      "description": "闪耀全场的黄金皮肤",
+      "icon": "bird:gold",
+      "price": 280
+    },
+    {
+      "id": "skin_steel",
+      "category": "bird",
+      "name": "机械鸟",
+      "description": "冷峻的钢蓝机甲风格",
+      "icon": "bird:steel",
+      "price": 220
+    },
+    {
+      "id": "skin_ghost",
+      "category": "bird",
+      "name": "幽灵鸟",
+      "description": "半透明的神秘幽灵",
+      "icon": "bird:ghost",
+      "price": 200
+    },
+    {
+      "id": "pipe_green",
+      "category": "pipe",
+      "name": "经典绿",
+      "description": "原汁原味的绿色管道",
+      "icon": "pipe:green",
+      "price": 0
+    },
+    {
+      "id": "pipe_gold",
+      "category": "pipe",
+      "name": "黄金管道",
+      "description": "金光闪闪的管道外观",
+      "icon": "pipe:gold",
+      "price": 160
+    },
+    {
+      "id": "pipe_crystal",
+      "category": "pipe",
+      "name": "水晶管道",
+      "description": "晶莹剔透的冰晶管道",
+      "icon": "pipe:crystal",
+      "price": 160
+    },
+    {
+      "id": "bg_day",
+      "category": "bg",
+      "name": "晴空",
+      "description": "阳光明媚的蓝天草地",
+      "icon": "bg:bg_day",
+      "price": 0
+    },
+    {
+      "id": "bg_sunset",
+      "category": "bg",
+      "name": "晚霞",
+      "description": "落日余晖下的城市天际线",
+      "icon": "bg:bg_sunset",
+      "price": 180
+    },
+    {
+      "id": "bg_night",
+      "category": "bg",
+      "name": "星夜",
+      "description": "月明星稀的静谧夜空",
+      "icon": "bg:bg_night",
+      "price": 180
+    },
+    {
+      "id": "bg_forest",
+      "category": "bg",
+      "name": "森林",
+      "description": "晨雾弥漫的针叶林",
+      "icon": "bg:bg_forest",
+      "price": 200
+    },
+    {
+      "id": "bg_aurora",
+      "category": "bg",
+      "name": "极光",
+      "description": "绚烂极光与雪山",
+      "icon": "bg:bg_aurora",
+      "price": 260
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACH-01",
+      "name": "初次起飞",
+      "description": "完成第一局游戏",
+      "rarity": "普通",
+      "rule": "firstRun"
+    },
+    {
+      "id": "ACH-02",
+      "name": "双位数",
+      "description": "单局得分达到 10 分",
+      "rarity": "普通",
+      "rule": "score10"
+    },
+    {
+      "id": "ACH-03",
+      "name": "三十而立",
+      "description": "单局得分达到 30 分",
+      "rarity": "稀有",
+      "rule": "score30"
+    },
+    {
+      "id": "ACH-04",
+      "name": "半百",
+      "description": "单局得分达到 50 分",
+      "rarity": "史诗",
+      "rule": "score50"
+    },
+    {
+      "id": "ACH-05",
+      "name": "铁壁",
+      "description": "单局内连续通过 20 根管道",
+      "rarity": "稀有",
+      "rule": "streak20"
+    },
+    {
+      "id": "ACH-06",
+      "name": "不屈",
+      "description": "同一会话内连续重开 10 次",
+      "rarity": "普通",
+      "rule": "restarts10"
+    },
+    {
+      "id": "ACH-07",
+      "name": "破纪录",
+      "description": "刷新个人历史最高分",
+      "rarity": "普通",
+      "rule": "newBest"
+    },
+    {
+      "id": "ACH-08",
+      "name": "夜行者",
+      "description": "在夜晚主题下单局得分达到 20 分",
+      "rarity": "稀有",
+      "rule": "night20"
+    },
+    {
+      "id": "ACH-09",
+      "name": "巨鸟",
+      "description": "在成长模式下达到成长体型且得分达到 20 分",
+      "rarity": "史诗",
+      "rule": "bigBird"
+    },
+    {
+      "id": "ACH-10",
+      "name": "长跑选手",
+      "description": "单局存活时间达到 3 分钟",
+      "rarity": "史诗",
+      "rule": "survive180"
+    },
+    {
+      "id": "ACH-11",
+      "name": "收藏家",
+      "description": "在商城拥有 3 件商品",
+      "rarity": "普通",
+      "rule": "shop3"
+    },
+    {
+      "id": "ACH-12",
+      "name": "小有积蓄",
+      "description": "累计获得 200 金币",
+      "rarity": "普通",
+      "rule": "coins200"
+    },
+    {
+      "id": "ACH-13",
+      "name": "困难征服者",
+      "description": "困难模式单局得分达到 15 分",
+      "rarity": "稀有",
+      "rule": "hard15"
+    },
+    {
+      "id": "ACH-14",
+      "name": "成长大师",
+      "description": "成长模式单局得分达到 30 分",
+      "rarity": "史诗",
+      "rule": "grow30"
+    },
+    {
+      "id": "ACH-15",
+      "name": "完美主义",
+      "description": "单局完美穿越 10 次",
+      "rarity": "稀有",
+      "rule": "perfect10"
+    },
+    {
+      "id": "ACH-16",
+      "name": "连击大师",
+      "description": "单局最高连击达到 8",
+      "rarity": "史诗",
+      "rule": "combo8"
+    },
+    {
+      "id": "ACH-17",
+      "name": "白金传奇",
+      "description": "在任意模式中获得白金奖牌",
+      "rarity": "传说",
+      "rule": "platinum"
+    },
+    {
+      "id": "ACH-18",
+      "name": "任务达人",
+      "description": "累计领取 5 次每日任务奖励",
+      "rarity": "稀有",
+      "rule": "missions5"
+    }
+  ],
+  "missions": [
+    {
+      "id": "score_run",
+      "type": "score_run",
+      "title": "单局得分达到 {n} 分",
+      "targetMin": 10,
+      "targetMax": 25,
+      "step": 5,
+      "reward": 40
+    },
+    {
+      "id": "pipes_total",
+      "type": "pipes_total",
+      "title": "累计穿越 {n} 根管道",
+      "targetMin": 15,
+      "targetMax": 40,
+      "step": 5,
+      "reward": 35
+    },
+    {
+      "id": "coins_total",
+      "type": "coins_total",
+      "title": "累计拾取 {n} 枚金币",
+      "targetMin": 15,
+      "targetMax": 35,
+      "step": 5,
+      "reward": 30
+    },
+    {
+      "id": "perfect_run",
+      "type": "perfect_run",
+      "title": "单局完美穿越 {n} 次",
+      "targetMin": 3,
+      "targetMax": 6,
+      "step": 1,
+      "reward": 45
+    },
+    {
+      "id": "hard_run",
+      "type": "hard_run",
+      "title": "困难模式得分 {n} 分",
+      "targetMin": 5,
+      "targetMax": 12,
+      "step": 1,
+      "reward": 55
+    },
+    {
+      "id": "combo_run",
+      "type": "combo_run",
+      "title": "单局最高连击达到 {n}",
+      "targetMin": 3,
+      "targetMax": 5,
+      "step": 1,
+      "reward": 50
+    }
+  ]
+}

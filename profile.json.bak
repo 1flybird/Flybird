@@ -1,0 +1,66 @@
+{
+    "achievements": [
+    ],
+    "bestScore": 0,
+    "bestScoreEasy": 0,
+    "bestScoreGrow": 0,
+    "bestScoreHard": 0,
+    "checksum": "sha256:d4f4b8f3043239cf3091cecc40aad917ebce0222ed66e2309f1515732284ad4f",
+    "coins": 0,
+    "equippedBg": "bg_day",
+    "equippedPipe": "pipe_green",
+    "equippedSkin": "skin_blue",
+    "lastPlayedAt": "",
+    "leaderboard": [
+    ],
+    "missionDate": "2026-12-28",
+    "missions": [
+        {
+            "claimed": false,
+            "id": "hard_run",
+            "progress": 0,
+            "reward": 55,
+            "target": 10,
+            "title": "困难模式得分 10 分",
+            "type": "hard_run"
+        },
+        {
+            "claimed": false,
+            "id": "perfect_run",
+            "progress": 0,
+            "reward": 45,
+            "target": 3,
+            "title": "单局完美穿越 3 次",
+            "type": "perfect_run"
+        },
+        {
+            "claimed": false,
+            "id": "pipes_total",
+            "progress": 0,
+            "reward": 35,
+            "target": 25,
+            "title": "累计穿越 25 根管道",
+            "type": "pipes_total"
+        }
+    ],
+    "missionsClaimed": 0,
+    "ownedItems": [
+    ],
+    "settings": {
+        "growMode": false,
+        "mode": "normal",
+        "reduceMotion": false,
+        "sound": true,
+        "textScale": 100,
+        "volume": 70
+    },
+    "stats": {
+        "bestDurationSec": 0,
+        "deathCounts": {
+        },
+        "totalPipes": 0
+    },
+    "totalCoinsEarned": 0,
+    "totalGames": 0,
+    "version": 3
+}
